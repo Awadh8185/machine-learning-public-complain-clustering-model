@@ -1,0 +1,1001 @@
+complaint_id,complaint_text,category
+1,Application rejected without reason,Certificates & Documents
+2,Wrong status shown in application tracking,Application Tracking
+3,Online payment failed while paying government fees,Payment & Refund
+4,Application pending for long time,Application Tracking
+5,Error while uploading required documents,Certificates & Documents
+6,Property tax payment deducted twice,Payment & Refund
+7,Website crashes while submitting application,Portal & Server
+8,Electricity bill payment failed,Payment & Refund
+9,OTP not received on registered mobile number,Login & Authentication
+10,Portal not opening on mobile device,Portal & Server
+11,Login session expires frequently,Login & Authentication
+12,Online payment failed while paying government fees,Payment & Refund
+13,OTP not received on registered mobile number,Login & Authentication
+14,Beneficiary details not updated,Application Tracking
+15,Electricity bill payment failed,Payment & Refund
+16,OTP not received on registered mobile number,Login & Authentication
+17,Unable to track application status,Application Tracking
+18,Birth certificate application stuck in pending status,Certificates & Documents
+19,Application rejected without reason,Certificates & Documents
+20,Property tax payment deducted twice,Payment & Refund
+21,Portal not opening on mobile device,Portal & Server
+22,Property tax payment deducted twice,Payment & Refund
+23,Birth certificate application stuck in pending status,Certificates & Documents
+24,Application pending for long time,Application Tracking
+25,Portal not opening on mobile device,Portal & Server
+26,Unable to download income certificate,Certificates & Documents
+27,Slow response from grievance portal,Portal & Server
+28,Server error during form submission,Portal & Server
+29,Unable to track application status,Application Tracking
+30,Password reset link not working,Login & Authentication
+31,Property tax payment deducted twice,Payment & Refund
+32,Error while uploading required documents,Certificates & Documents
+33,Birth certificate application stuck in pending status,Certificates & Documents
+34,Unable to download income certificate,Certificates & Documents
+35,No update received after submission,Application Tracking
+36,Unable to track application status,Application Tracking
+37,Unable to download income certificate,Certificates & Documents
+38,Portal not opening on mobile device,Portal & Server
+39,Unable to login to e-governance portal,Login & Authentication
+40,Payment deducted but service not delivered,Payment & Refund
+41,Portal not opening on mobile device,Portal & Server
+42,Online payment failed while paying government fees,Payment & Refund
+43,Wrong status shown in application tracking,Application Tracking
+44,Wrong status shown in application tracking,Application Tracking
+45,Slow response from grievance portal,Portal & Server
+46,Digital signature not accepted during login,Login & Authentication
+47,Property tax payment deducted twice,Payment & Refund
+48,Beneficiary details not updated,Application Tracking
+49,Beneficiary details not updated,Application Tracking
+50,Slow response from grievance portal,Portal & Server
+51,Online payment failed while paying government fees,Payment & Refund
+52,Website crashes while submitting application,Portal & Server
+53,Payment deducted but service not delivered,Payment & Refund
+54,Website crashes while submitting application,Portal & Server
+55,Birth certificate application stuck in pending status,Certificates & Documents
+56,Unable to download income certificate,Certificates & Documents
+57,Electricity bill payment failed,Payment & Refund
+58,Application pending for long time,Application Tracking
+59,Caste certificate not generated after approval,Certificates & Documents
+60,Portal not loading properly,Portal & Server
+61,Application rejected without reason,Certificates & Documents
+62,Wrong status shown in application tracking,Application Tracking
+63,Digital signature not accepted during login,Login & Authentication
+64,Error while uploading required documents,Certificates & Documents
+65,Website crashes while submitting application,Portal & Server
+66,Electricity bill payment failed,Payment & Refund
+67,Unable to login to e-governance portal,Login & Authentication
+68,Digital signature not accepted during login,Login & Authentication
+69,Portal not loading properly,Portal & Server
+70,Payment deducted but service not delivered,Payment & Refund
+71,Electricity bill payment failed,Payment & Refund
+72,Refund not received for failed transaction,Payment & Refund
+73,Online payment failed while paying government fees,Payment & Refund
+74,Application pending for long time,Application Tracking
+75,Password reset link not working,Login & Authentication
+76,Password reset link not working,Login & Authentication
+77,Online payment failed while paying government fees,Payment & Refund
+78,Beneficiary details not updated,Application Tracking
+79,Application rejected without reason,Certificates & Documents
+80,Unable to login to e-governance portal,Login & Authentication
+81,OTP not received on registered mobile number,Login & Authentication
+82,Server error during form submission,Portal & Server
+83,Electricity bill payment failed,Payment & Refund
+84,Wrong status shown in application tracking,Application Tracking
+85,Refund not received for failed transaction,Payment & Refund
+86,Application pending for long time,Application Tracking
+87,Refund not received for failed transaction,Payment & Refund
+88,No update received after submission,Application Tracking
+89,Refund not received for failed transaction,Payment & Refund
+90,Server error during form submission,Portal & Server
+91,Error while uploading required documents,Certificates & Documents
+92,Refund not received for failed transaction,Payment & Refund
+93,Property tax payment deducted twice,Payment & Refund
+94,Payment deducted but service not delivered,Payment & Refund
+95,Electricity bill payment failed,Payment & Refund
+96,Unable to download income certificate,Certificates & Documents
+97,Unable to login to e-governance portal,Login & Authentication
+98,Server error during form submission,Portal & Server
+99,Electricity bill payment failed,Payment & Refund
+100,Refund not received for failed transaction,Payment & Refund
+101,Unable to login to e-governance portal,Login & Authentication
+102,Property tax payment deducted twice,Payment & Refund
+103,Login session expires frequently,Login & Authentication
+104,OTP not received on registered mobile number,Login & Authentication
+105,Unable to download income certificate,Certificates & Documents
+106,Website crashes while submitting application,Portal & Server
+107,Unable to track application status,Application Tracking
+108,Slow response from grievance portal,Portal & Server
+109,Unable to track application status,Application Tracking
+110,Digital signature not accepted during login,Login & Authentication
+111,Property tax payment deducted twice,Payment & Refund
+112,Website crashes while submitting application,Portal & Server
+113,Unable to download income certificate,Certificates & Documents
+114,Application pending for long time,Application Tracking
+115,Property tax payment deducted twice,Payment & Refund
+116,Beneficiary details not updated,Application Tracking
+117,Portal not loading properly,Portal & Server
+118,Refund not received for failed transaction,Payment & Refund
+119,Server error during form submission,Portal & Server
+120,Application pending for long time,Application Tracking
+121,Unable to download income certificate,Certificates & Documents
+122,Portal not opening on mobile device,Portal & Server
+123,Unable to track application status,Application Tracking
+124,Property tax payment deducted twice,Payment & Refund
+125,Password reset link not working,Login & Authentication
+126,Slow response from grievance portal,Portal & Server
+127,Beneficiary details not updated,Application Tracking
+128,Slow response from grievance portal,Portal & Server
+129,Online payment failed while paying government fees,Payment & Refund
+130,Login session expires frequently,Login & Authentication
+131,Error while uploading required documents,Certificates & Documents
+132,Portal not loading properly,Portal & Server
+133,Application rejected without reason,Certificates & Documents
+134,OTP not received on registered mobile number,Login & Authentication
+135,Payment deducted but service not delivered,Payment & Refund
+136,Beneficiary details not updated,Application Tracking
+137,Slow response from grievance portal,Portal & Server
+138,Unable to download income certificate,Certificates & Documents
+139,Application rejected without reason,Certificates & Documents
+140,Caste certificate not generated after approval,Certificates & Documents
+141,Payment deducted but service not delivered,Payment & Refund
+142,Portal not opening on mobile device,Portal & Server
+143,Portal not opening on mobile device,Portal & Server
+144,Error while uploading required documents,Certificates & Documents
+145,Website crashes while submitting application,Portal & Server
+146,Password reset link not working,Login & Authentication
+147,Unable to download income certificate,Certificates & Documents
+148,Password reset link not working,Login & Authentication
+149,Website crashes while submitting application,Portal & Server
+150,Application pending for long time,Application Tracking
+151,Slow response from grievance portal,Portal & Server
+152,Caste certificate not generated after approval,Certificates & Documents
+153,Server error during form submission,Portal & Server
+154,Unable to track application status,Application Tracking
+155,Digital signature not accepted during login,Login & Authentication
+156,Digital signature not accepted during login,Login & Authentication
+157,Refund not received for failed transaction,Payment & Refund
+158,Application rejected without reason,Certificates & Documents
+159,Slow response from grievance portal,Portal & Server
+160,Password reset link not working,Login & Authentication
+161,Server error during form submission,Portal & Server
+162,Wrong status shown in application tracking,Application Tracking
+163,Unable to download income certificate,Certificates & Documents
+164,No update received after submission,Application Tracking
+165,Error while uploading required documents,Certificates & Documents
+166,Unable to download income certificate,Certificates & Documents
+167,Portal not loading properly,Portal & Server
+168,Login session expires frequently,Login & Authentication
+169,Payment deducted but service not delivered,Payment & Refund
+170,Beneficiary details not updated,Application Tracking
+171,Application pending for long time,Application Tracking
+172,No update received after submission,Application Tracking
+173,Application pending for long time,Application Tracking
+174,Application pending for long time,Application Tracking
+175,Beneficiary details not updated,Application Tracking
+176,No update received after submission,Application Tracking
+177,OTP not received on registered mobile number,Login & Authentication
+178,Wrong status shown in application tracking,Application Tracking
+179,Application rejected without reason,Certificates & Documents
+180,Unable to download income certificate,Certificates & Documents
+181,Digital signature not accepted during login,Login & Authentication
+182,Portal not loading properly,Portal & Server
+183,Wrong status shown in application tracking,Application Tracking
+184,Unable to download income certificate,Certificates & Documents
+185,Application pending for long time,Application Tracking
+186,Caste certificate not generated after approval,Certificates & Documents
+187,Slow response from grievance portal,Portal & Server
+188,Online payment failed while paying government fees,Payment & Refund
+189,Unable to login to e-governance portal,Login & Authentication
+190,Unable to login to e-governance portal,Login & Authentication
+191,Login session expires frequently,Login & Authentication
+192,Payment deducted but service not delivered,Payment & Refund
+193,Server error during form submission,Portal & Server
+194,Payment deducted but service not delivered,Payment & Refund
+195,Property tax payment deducted twice,Payment & Refund
+196,Beneficiary details not updated,Application Tracking
+197,Online payment failed while paying government fees,Payment & Refund
+198,Slow response from grievance portal,Portal & Server
+199,Application pending for long time,Application Tracking
+200,Payment deducted but service not delivered,Payment & Refund
+201,Password reset link not working,Login & Authentication
+202,Application pending for long time,Application Tracking
+203,Online payment failed while paying government fees,Payment & Refund
+204,No update received after submission,Application Tracking
+205,OTP not received on registered mobile number,Login & Authentication
+206,Birth certificate application stuck in pending status,Certificates & Documents
+207,Payment deducted but service not delivered,Payment & Refund
+208,Online payment failed while paying government fees,Payment & Refund
+209,Password reset link not working,Login & Authentication
+210,Password reset link not working,Login & Authentication
+211,Website crashes while submitting application,Portal & Server
+212,Application pending for long time,Application Tracking
+213,Slow response from grievance portal,Portal & Server
+214,Application rejected without reason,Certificates & Documents
+215,Digital signature not accepted during login,Login & Authentication
+216,Refund not received for failed transaction,Payment & Refund
+217,Digital signature not accepted during login,Login & Authentication
+218,Unable to download income certificate,Certificates & Documents
+219,Unable to track application status,Application Tracking
+220,Server error during form submission,Portal & Server
+221,Birth certificate application stuck in pending status,Certificates & Documents
+222,Password reset link not working,Login & Authentication
+223,Login session expires frequently,Login & Authentication
+224,Refund not received for failed transaction,Payment & Refund
+225,Beneficiary details not updated,Application Tracking
+226,Application rejected without reason,Certificates & Documents
+227,Error while uploading required documents,Certificates & Documents
+228,OTP not received on registered mobile number,Login & Authentication
+229,Error while uploading required documents,Certificates & Documents
+230,Caste certificate not generated after approval,Certificates & Documents
+231,Application rejected without reason,Certificates & Documents
+232,Birth certificate application stuck in pending status,Certificates & Documents
+233,Digital signature not accepted during login,Login & Authentication
+234,Unable to track application status,Application Tracking
+235,Refund not received for failed transaction,Payment & Refund
+236,Electricity bill payment failed,Payment & Refund
+237,Portal not loading properly,Portal & Server
+238,Login session expires frequently,Login & Authentication
+239,Online payment failed while paying government fees,Payment & Refund
+240,Website crashes while submitting application,Portal & Server
+241,OTP not received on registered mobile number,Login & Authentication
+242,Application rejected without reason,Certificates & Documents
+243,Server error during form submission,Portal & Server
+244,Beneficiary details not updated,Application Tracking
+245,Beneficiary details not updated,Application Tracking
+246,Refund not received for failed transaction,Payment & Refund
+247,Error while uploading required documents,Certificates & Documents
+248,Unable to login to e-governance portal,Login & Authentication
+249,Birth certificate application stuck in pending status,Certificates & Documents
+250,OTP not received on registered mobile number,Login & Authentication
+251,Portal not opening on mobile device,Portal & Server
+252,Password reset link not working,Login & Authentication
+253,Electricity bill payment failed,Payment & Refund
+254,Unable to login to e-governance portal,Login & Authentication
+255,Application pending for long time,Application Tracking
+256,Slow response from grievance portal,Portal & Server
+257,OTP not received on registered mobile number,Login & Authentication
+258,OTP not received on registered mobile number,Login & Authentication
+259,Slow response from grievance portal,Portal & Server
+260,Payment deducted but service not delivered,Payment & Refund
+261,Payment deducted but service not delivered,Payment & Refund
+262,Login session expires frequently,Login & Authentication
+263,Portal not opening on mobile device,Portal & Server
+264,Wrong status shown in application tracking,Application Tracking
+265,Digital signature not accepted during login,Login & Authentication
+266,Website crashes while submitting application,Portal & Server
+267,Portal not opening on mobile device,Portal & Server
+268,Error while uploading required documents,Certificates & Documents
+269,Application pending for long time,Application Tracking
+270,Electricity bill payment failed,Payment & Refund
+271,Beneficiary details not updated,Application Tracking
+272,Error while uploading required documents,Certificates & Documents
+273,Portal not loading properly,Portal & Server
+274,Property tax payment deducted twice,Payment & Refund
+275,Digital signature not accepted during login,Login & Authentication
+276,Wrong status shown in application tracking,Application Tracking
+277,Caste certificate not generated after approval,Certificates & Documents
+278,Unable to login to e-governance portal,Login & Authentication
+279,Digital signature not accepted during login,Login & Authentication
+280,Property tax payment deducted twice,Payment & Refund
+281,Caste certificate not generated after approval,Certificates & Documents
+282,OTP not received on registered mobile number,Login & Authentication
+283,No update received after submission,Application Tracking
+284,No update received after submission,Application Tracking
+285,Portal not loading properly,Portal & Server
+286,Application rejected without reason,Certificates & Documents
+287,Website crashes while submitting application,Portal & Server
+288,Login session expires frequently,Login & Authentication
+289,Server error during form submission,Portal & Server
+290,OTP not received on registered mobile number,Login & Authentication
+291,Electricity bill payment failed,Payment & Refund
+292,Digital signature not accepted during login,Login & Authentication
+293,Website crashes while submitting application,Portal & Server
+294,Wrong status shown in application tracking,Application Tracking
+295,Login session expires frequently,Login & Authentication
+296,Electricity bill payment failed,Payment & Refund
+297,Online payment failed while paying government fees,Payment & Refund
+298,Unable to track application status,Application Tracking
+299,Wrong status shown in application tracking,Application Tracking
+300,Payment deducted but service not delivered,Payment & Refund
+301,Digital signature not accepted during login,Login & Authentication
+302,Birth certificate application stuck in pending status,Certificates & Documents
+303,Unable to login to e-governance portal,Login & Authentication
+304,Unable to track application status,Application Tracking
+305,Unable to track application status,Application Tracking
+306,Electricity bill payment failed,Payment & Refund
+307,Slow response from grievance portal,Portal & Server
+308,Birth certificate application stuck in pending status,Certificates & Documents
+309,Server error during form submission,Portal & Server
+310,Online payment failed while paying government fees,Payment & Refund
+311,Portal not opening on mobile device,Portal & Server
+312,Refund not received for failed transaction,Payment & Refund
+313,Password reset link not working,Login & Authentication
+314,Server error during form submission,Portal & Server
+315,Portal not loading properly,Portal & Server
+316,Wrong status shown in application tracking,Application Tracking
+317,Error while uploading required documents,Certificates & Documents
+318,Wrong status shown in application tracking,Application Tracking
+319,Portal not opening on mobile device,Portal & Server
+320,Online payment failed while paying government fees,Payment & Refund
+321,Beneficiary details not updated,Application Tracking
+322,Online payment failed while paying government fees,Payment & Refund
+323,Error while uploading required documents,Certificates & Documents
+324,Application pending for long time,Application Tracking
+325,Login session expires frequently,Login & Authentication
+326,Slow response from grievance portal,Portal & Server
+327,Application rejected without reason,Certificates & Documents
+328,Error while uploading required documents,Certificates & Documents
+329,Wrong status shown in application tracking,Application Tracking
+330,Refund not received for failed transaction,Payment & Refund
+331,Digital signature not accepted during login,Login & Authentication
+332,Portal not opening on mobile device,Portal & Server
+333,Online payment failed while paying government fees,Payment & Refund
+334,Digital signature not accepted during login,Login & Authentication
+335,Error while uploading required documents,Certificates & Documents
+336,Digital signature not accepted during login,Login & Authentication
+337,Server error during form submission,Portal & Server
+338,No update received after submission,Application Tracking
+339,Portal not opening on mobile device,Portal & Server
+340,Beneficiary details not updated,Application Tracking
+341,Online payment failed while paying government fees,Payment & Refund
+342,Unable to login to e-governance portal,Login & Authentication
+343,No update received after submission,Application Tracking
+344,Portal not loading properly,Portal & Server
+345,Unable to download income certificate,Certificates & Documents
+346,Website crashes while submitting application,Portal & Server
+347,Login session expires frequently,Login & Authentication
+348,Caste certificate not generated after approval,Certificates & Documents
+349,Portal not loading properly,Portal & Server
+350,Electricity bill payment failed,Payment & Refund
+351,No update received after submission,Application Tracking
+352,Electricity bill payment failed,Payment & Refund
+353,Birth certificate application stuck in pending status,Certificates & Documents
+354,Server error during form submission,Portal & Server
+355,Error while uploading required documents,Certificates & Documents
+356,Unable to login to e-governance portal,Login & Authentication
+357,Password reset link not working,Login & Authentication
+358,Property tax payment deducted twice,Payment & Refund
+359,Payment deducted but service not delivered,Payment & Refund
+360,OTP not received on registered mobile number,Login & Authentication
+361,Portal not opening on mobile device,Portal & Server
+362,Digital signature not accepted during login,Login & Authentication
+363,Website crashes while submitting application,Portal & Server
+364,Login session expires frequently,Login & Authentication
+365,Payment deducted but service not delivered,Payment & Refund
+366,Website crashes while submitting application,Portal & Server
+367,Password reset link not working,Login & Authentication
+368,Caste certificate not generated after approval,Certificates & Documents
+369,Caste certificate not generated after approval,Certificates & Documents
+370,Error while uploading required documents,Certificates & Documents
+371,Unable to login to e-governance portal,Login & Authentication
+372,Beneficiary details not updated,Application Tracking
+373,Property tax payment deducted twice,Payment & Refund
+374,Birth certificate application stuck in pending status,Certificates & Documents
+375,Password reset link not working,Login & Authentication
+376,Portal not opening on mobile device,Portal & Server
+377,Login session expires frequently,Login & Authentication
+378,Beneficiary details not updated,Application Tracking
+379,Beneficiary details not updated,Application Tracking
+380,Refund not received for failed transaction,Payment & Refund
+381,Login session expires frequently,Login & Authentication
+382,Online payment failed while paying government fees,Payment & Refund
+383,Unable to track application status,Application Tracking
+384,Property tax payment deducted twice,Payment & Refund
+385,Refund not received for failed transaction,Payment & Refund
+386,Portal not loading properly,Portal & Server
+387,Property tax payment deducted twice,Payment & Refund
+388,Error while uploading required documents,Certificates & Documents
+389,Login session expires frequently,Login & Authentication
+390,Slow response from grievance portal,Portal & Server
+391,Unable to login to e-governance portal,Login & Authentication
+392,Error while uploading required documents,Certificates & Documents
+393,Password reset link not working,Login & Authentication
+394,Portal not opening on mobile device,Portal & Server
+395,Slow response from grievance portal,Portal & Server
+396,Password reset link not working,Login & Authentication
+397,Portal not opening on mobile device,Portal & Server
+398,Unable to login to e-governance portal,Login & Authentication
+399,Application pending for long time,Application Tracking
+400,Portal not loading properly,Portal & Server
+401,Server error during form submission,Portal & Server
+402,Unable to login to e-governance portal,Login & Authentication
+403,Refund not received for failed transaction,Payment & Refund
+404,Unable to download income certificate,Certificates & Documents
+405,Birth certificate application stuck in pending status,Certificates & Documents
+406,No update received after submission,Application Tracking
+407,Caste certificate not generated after approval,Certificates & Documents
+408,Property tax payment deducted twice,Payment & Refund
+409,OTP not received on registered mobile number,Login & Authentication
+410,Online payment failed while paying government fees,Payment & Refund
+411,Online payment failed while paying government fees,Payment & Refund
+412,Portal not opening on mobile device,Portal & Server
+413,Portal not opening on mobile device,Portal & Server
+414,Server error during form submission,Portal & Server
+415,Payment deducted but service not delivered,Payment & Refund
+416,Online payment failed while paying government fees,Payment & Refund
+417,Caste certificate not generated after approval,Certificates & Documents
+418,Unable to download income certificate,Certificates & Documents
+419,Slow response from grievance portal,Portal & Server
+420,Property tax payment deducted twice,Payment & Refund
+421,Online payment failed while paying government fees,Payment & Refund
+422,Portal not loading properly,Portal & Server
+423,Wrong status shown in application tracking,Application Tracking
+424,Slow response from grievance portal,Portal & Server
+425,Portal not loading properly,Portal & Server
+426,Application pending for long time,Application Tracking
+427,Application pending for long time,Application Tracking
+428,Slow response from grievance portal,Portal & Server
+429,Portal not loading properly,Portal & Server
+430,Refund not received for failed transaction,Payment & Refund
+431,Birth certificate application stuck in pending status,Certificates & Documents
+432,Property tax payment deducted twice,Payment & Refund
+433,Wrong status shown in application tracking,Application Tracking
+434,Wrong status shown in application tracking,Application Tracking
+435,Digital signature not accepted during login,Login & Authentication
+436,Wrong status shown in application tracking,Application Tracking
+437,Application pending for long time,Application Tracking
+438,Unable to track application status,Application Tracking
+439,Birth certificate application stuck in pending status,Certificates & Documents
+440,Portal not loading properly,Portal & Server
+441,Unable to track application status,Application Tracking
+442,Error while uploading required documents,Certificates & Documents
+443,Server error during form submission,Portal & Server
+444,Error while uploading required documents,Certificates & Documents
+445,Application rejected without reason,Certificates & Documents
+446,Unable to login to e-governance portal,Login & Authentication
+447,Refund not received for failed transaction,Payment & Refund
+448,Slow response from grievance portal,Portal & Server
+449,Password reset link not working,Login & Authentication
+450,Electricity bill payment failed,Payment & Refund
+451,Beneficiary details not updated,Application Tracking
+452,Property tax payment deducted twice,Payment & Refund
+453,Server error during form submission,Portal & Server
+454,Refund not received for failed transaction,Payment & Refund
+455,Digital signature not accepted during login,Login & Authentication
+456,Property tax payment deducted twice,Payment & Refund
+457,Password reset link not working,Login & Authentication
+458,Wrong status shown in application tracking,Application Tracking
+459,Electricity bill payment failed,Payment & Refund
+460,Wrong status shown in application tracking,Application Tracking
+461,Digital signature not accepted during login,Login & Authentication
+462,No update received after submission,Application Tracking
+463,OTP not received on registered mobile number,Login & Authentication
+464,Server error during form submission,Portal & Server
+465,Application rejected without reason,Certificates & Documents
+466,Unable to track application status,Application Tracking
+467,Login session expires frequently,Login & Authentication
+468,OTP not received on registered mobile number,Login & Authentication
+469,Payment deducted but service not delivered,Payment & Refund
+470,Birth certificate application stuck in pending status,Certificates & Documents
+471,OTP not received on registered mobile number,Login & Authentication
+472,Unable to track application status,Application Tracking
+473,Birth certificate application stuck in pending status,Certificates & Documents
+474,No update received after submission,Application Tracking
+475,Portal not opening on mobile device,Portal & Server
+476,Property tax payment deducted twice,Payment & Refund
+477,Portal not loading properly,Portal & Server
+478,Server error during form submission,Portal & Server
+479,Application rejected without reason,Certificates & Documents
+480,Electricity bill payment failed,Payment & Refund
+481,Unable to download income certificate,Certificates & Documents
+482,Caste certificate not generated after approval,Certificates & Documents
+483,Slow response from grievance portal,Portal & Server
+484,Electricity bill payment failed,Payment & Refund
+485,OTP not received on registered mobile number,Login & Authentication
+486,Online payment failed while paying government fees,Payment & Refund
+487,Website crashes while submitting application,Portal & Server
+488,Error while uploading required documents,Certificates & Documents
+489,Digital signature not accepted during login,Login & Authentication
+490,Website crashes while submitting application,Portal & Server
+491,Wrong status shown in application tracking,Application Tracking
+492,Electricity bill payment failed,Payment & Refund
+493,Portal not loading properly,Portal & Server
+494,No update received after submission,Application Tracking
+495,Property tax payment deducted twice,Payment & Refund
+496,Digital signature not accepted during login,Login & Authentication
+497,Electricity bill payment failed,Payment & Refund
+498,Birth certificate application stuck in pending status,Certificates & Documents
+499,Slow response from grievance portal,Portal & Server
+500,Slow response from grievance portal,Portal & Server
+501,No update received after submission,Application Tracking
+502,No update received after submission,Application Tracking
+503,Slow response from grievance portal,Portal & Server
+504,Application rejected without reason,Certificates & Documents
+505,Website crashes while submitting application,Portal & Server
+506,Digital signature not accepted during login,Login & Authentication
+507,Refund not received for failed transaction,Payment & Refund
+508,Application rejected without reason,Certificates & Documents
+509,Server error during form submission,Portal & Server
+510,OTP not received on registered mobile number,Login & Authentication
+511,Application pending for long time,Application Tracking
+512,OTP not received on registered mobile number,Login & Authentication
+513,Error while uploading required documents,Certificates & Documents
+514,Caste certificate not generated after approval,Certificates & Documents
+515,Wrong status shown in application tracking,Application Tracking
+516,Application rejected without reason,Certificates & Documents
+517,Birth certificate application stuck in pending status,Certificates & Documents
+518,Property tax payment deducted twice,Payment & Refund
+519,Password reset link not working,Login & Authentication
+520,Application rejected without reason,Certificates & Documents
+521,Property tax payment deducted twice,Payment & Refund
+522,OTP not received on registered mobile number,Login & Authentication
+523,Server error during form submission,Portal & Server
+524,Unable to login to e-governance portal,Login & Authentication
+525,Slow response from grievance portal,Portal & Server
+526,Website crashes while submitting application,Portal & Server
+527,Online payment failed while paying government fees,Payment & Refund
+528,Wrong status shown in application tracking,Application Tracking
+529,Unable to login to e-governance portal,Login & Authentication
+530,Refund not received for failed transaction,Payment & Refund
+531,Birth certificate application stuck in pending status,Certificates & Documents
+532,Server error during form submission,Portal & Server
+533,Application pending for long time,Application Tracking
+534,Refund not received for failed transaction,Payment & Refund
+535,No update received after submission,Application Tracking
+536,Unable to download income certificate,Certificates & Documents
+537,Login session expires frequently,Login & Authentication
+538,Property tax payment deducted twice,Payment & Refund
+539,Application pending for long time,Application Tracking
+540,Error while uploading required documents,Certificates & Documents
+541,Error while uploading required documents,Certificates & Documents
+542,Unable to download income certificate,Certificates & Documents
+543,Wrong status shown in application tracking,Application Tracking
+544,Website crashes while submitting application,Portal & Server
+545,Beneficiary details not updated,Application Tracking
+546,Portal not loading properly,Portal & Server
+547,Caste certificate not generated after approval,Certificates & Documents
+548,Portal not loading properly,Portal & Server
+549,Password reset link not working,Login & Authentication
+550,Application pending for long time,Application Tracking
+551,Property tax payment deducted twice,Payment & Refund
+552,Portal not opening on mobile device,Portal & Server
+553,Login session expires frequently,Login & Authentication
+554,Digital signature not accepted during login,Login & Authentication
+555,Online payment failed while paying government fees,Payment & Refund
+556,Property tax payment deducted twice,Payment & Refund
+557,Birth certificate application stuck in pending status,Certificates & Documents
+558,Wrong status shown in application tracking,Application Tracking
+559,Property tax payment deducted twice,Payment & Refund
+560,Portal not loading properly,Portal & Server
+561,Electricity bill payment failed,Payment & Refund
+562,Electricity bill payment failed,Payment & Refund
+563,Online payment failed while paying government fees,Payment & Refund
+564,Slow response from grievance portal,Portal & Server
+565,Beneficiary details not updated,Application Tracking
+566,Refund not received for failed transaction,Payment & Refund
+567,Application rejected without reason,Certificates & Documents
+568,Caste certificate not generated after approval,Certificates & Documents
+569,Slow response from grievance portal,Portal & Server
+570,Online payment failed while paying government fees,Payment & Refund
+571,Payment deducted but service not delivered,Payment & Refund
+572,Application pending for long time,Application Tracking
+573,Error while uploading required documents,Certificates & Documents
+574,Birth certificate application stuck in pending status,Certificates & Documents
+575,Application rejected without reason,Certificates & Documents
+576,Error while uploading required documents,Certificates & Documents
+577,Payment deducted but service not delivered,Payment & Refund
+578,Payment deducted but service not delivered,Payment & Refund
+579,Website crashes while submitting application,Portal & Server
+580,Birth certificate application stuck in pending status,Certificates & Documents
+581,No update received after submission,Application Tracking
+582,Wrong status shown in application tracking,Application Tracking
+583,Portal not opening on mobile device,Portal & Server
+584,Slow response from grievance portal,Portal & Server
+585,Digital signature not accepted during login,Login & Authentication
+586,Login session expires frequently,Login & Authentication
+587,Login session expires frequently,Login & Authentication
+588,Application rejected without reason,Certificates & Documents
+589,Property tax payment deducted twice,Payment & Refund
+590,Refund not received for failed transaction,Payment & Refund
+591,Portal not opening on mobile device,Portal & Server
+592,Unable to download income certificate,Certificates & Documents
+593,Online payment failed while paying government fees,Payment & Refund
+594,Online payment failed while paying government fees,Payment & Refund
+595,Portal not opening on mobile device,Portal & Server
+596,Server error during form submission,Portal & Server
+597,Unable to download income certificate,Certificates & Documents
+598,Property tax payment deducted twice,Payment & Refund
+599,Property tax payment deducted twice,Payment & Refund
+600,Digital signature not accepted during login,Login & Authentication
+601,Electricity bill payment failed,Payment & Refund
+602,Wrong status shown in application tracking,Application Tracking
+603,Digital signature not accepted during login,Login & Authentication
+604,Application pending for long time,Application Tracking
+605,Beneficiary details not updated,Application Tracking
+606,Birth certificate application stuck in pending status,Certificates & Documents
+607,Payment deducted but service not delivered,Payment & Refund
+608,Unable to login to e-governance portal,Login & Authentication
+609,Caste certificate not generated after approval,Certificates & Documents
+610,Caste certificate not generated after approval,Certificates & Documents
+611,Refund not received for failed transaction,Payment & Refund
+612,Error while uploading required documents,Certificates & Documents
+613,No update received after submission,Application Tracking
+614,Application pending for long time,Application Tracking
+615,Unable to download income certificate,Certificates & Documents
+616,Server error during form submission,Portal & Server
+617,Payment deducted but service not delivered,Payment & Refund
+618,Unable to track application status,Application Tracking
+619,Digital signature not accepted during login,Login & Authentication
+620,Unable to login to e-governance portal,Login & Authentication
+621,Slow response from grievance portal,Portal & Server
+622,OTP not received on registered mobile number,Login & Authentication
+623,Online payment failed while paying government fees,Payment & Refund
+624,Birth certificate application stuck in pending status,Certificates & Documents
+625,OTP not received on registered mobile number,Login & Authentication
+626,Website crashes while submitting application,Portal & Server
+627,Unable to login to e-governance portal,Login & Authentication
+628,Portal not opening on mobile device,Portal & Server
+629,Server error during form submission,Portal & Server
+630,Payment deducted but service not delivered,Payment & Refund
+631,Website crashes while submitting application,Portal & Server
+632,Online payment failed while paying government fees,Payment & Refund
+633,Unable to login to e-governance portal,Login & Authentication
+634,Digital signature not accepted during login,Login & Authentication
+635,Password reset link not working,Login & Authentication
+636,Application pending for long time,Application Tracking
+637,Slow response from grievance portal,Portal & Server
+638,Password reset link not working,Login & Authentication
+639,Unable to download income certificate,Certificates & Documents
+640,Application rejected without reason,Certificates & Documents
+641,Caste certificate not generated after approval,Certificates & Documents
+642,Caste certificate not generated after approval,Certificates & Documents
+643,No update received after submission,Application Tracking
+644,Birth certificate application stuck in pending status,Certificates & Documents
+645,Electricity bill payment failed,Payment & Refund
+646,Error while uploading required documents,Certificates & Documents
+647,Server error during form submission,Portal & Server
+648,Caste certificate not generated after approval,Certificates & Documents
+649,Wrong status shown in application tracking,Application Tracking
+650,Beneficiary details not updated,Application Tracking
+651,Application rejected without reason,Certificates & Documents
+652,Digital signature not accepted during login,Login & Authentication
+653,Unable to login to e-governance portal,Login & Authentication
+654,Birth certificate application stuck in pending status,Certificates & Documents
+655,Caste certificate not generated after approval,Certificates & Documents
+656,Unable to download income certificate,Certificates & Documents
+657,Caste certificate not generated after approval,Certificates & Documents
+658,Portal not opening on mobile device,Portal & Server
+659,OTP not received on registered mobile number,Login & Authentication
+660,Slow response from grievance portal,Portal & Server
+661,Online payment failed while paying government fees,Payment & Refund
+662,Beneficiary details not updated,Application Tracking
+663,Digital signature not accepted during login,Login & Authentication
+664,Electricity bill payment failed,Payment & Refund
+665,Wrong status shown in application tracking,Application Tracking
+666,Online payment failed while paying government fees,Payment & Refund
+667,Digital signature not accepted during login,Login & Authentication
+668,OTP not received on registered mobile number,Login & Authentication
+669,Login session expires frequently,Login & Authentication
+670,Unable to download income certificate,Certificates & Documents
+671,Error while uploading required documents,Certificates & Documents
+672,Unable to track application status,Application Tracking
+673,Password reset link not working,Login & Authentication
+674,Server error during form submission,Portal & Server
+675,Wrong status shown in application tracking,Application Tracking
+676,Digital signature not accepted during login,Login & Authentication
+677,OTP not received on registered mobile number,Login & Authentication
+678,Online payment failed while paying government fees,Payment & Refund
+679,Online payment failed while paying government fees,Payment & Refund
+680,Wrong status shown in application tracking,Application Tracking
+681,Beneficiary details not updated,Application Tracking
+682,Refund not received for failed transaction,Payment & Refund
+683,Refund not received for failed transaction,Payment & Refund
+684,Portal not opening on mobile device,Portal & Server
+685,Beneficiary details not updated,Application Tracking
+686,Unable to track application status,Application Tracking
+687,Application pending for long time,Application Tracking
+688,Server error during form submission,Portal & Server
+689,Portal not opening on mobile device,Portal & Server
+690,Website crashes while submitting application,Portal & Server
+691,Electricity bill payment failed,Payment & Refund
+692,No update received after submission,Application Tracking
+693,Beneficiary details not updated,Application Tracking
+694,Electricity bill payment failed,Payment & Refund
+695,Birth certificate application stuck in pending status,Certificates & Documents
+696,Unable to track application status,Application Tracking
+697,Login session expires frequently,Login & Authentication
+698,Application rejected without reason,Certificates & Documents
+699,Slow response from grievance portal,Portal & Server
+700,Caste certificate not generated after approval,Certificates & Documents
+701,Error while uploading required documents,Certificates & Documents
+702,Electricity bill payment failed,Payment & Refund
+703,Unable to track application status,Application Tracking
+704,Slow response from grievance portal,Portal & Server
+705,Server error during form submission,Portal & Server
+706,Application pending for long time,Application Tracking
+707,Application pending for long time,Application Tracking
+708,OTP not received on registered mobile number,Login & Authentication
+709,Login session expires frequently,Login & Authentication
+710,Unable to download income certificate,Certificates & Documents
+711,Property tax payment deducted twice,Payment & Refund
+712,Beneficiary details not updated,Application Tracking
+713,Property tax payment deducted twice,Payment & Refund
+714,Refund not received for failed transaction,Payment & Refund
+715,Application rejected without reason,Certificates & Documents
+716,Application pending for long time,Application Tracking
+717,Beneficiary details not updated,Application Tracking
+718,Unable to download income certificate,Certificates & Documents
+719,Electricity bill payment failed,Payment & Refund
+720,Caste certificate not generated after approval,Certificates & Documents
+721,Slow response from grievance portal,Portal & Server
+722,Application rejected without reason,Certificates & Documents
+723,Login session expires frequently,Login & Authentication
+724,Error while uploading required documents,Certificates & Documents
+725,Unable to track application status,Application Tracking
+726,Property tax payment deducted twice,Payment & Refund
+727,Portal not opening on mobile device,Portal & Server
+728,Unable to track application status,Application Tracking
+729,Unable to track application status,Application Tracking
+730,Password reset link not working,Login & Authentication
+731,Refund not received for failed transaction,Payment & Refund
+732,Unable to download income certificate,Certificates & Documents
+733,Portal not loading properly,Portal & Server
+734,Application pending for long time,Application Tracking
+735,Slow response from grievance portal,Portal & Server
+736,Refund not received for failed transaction,Payment & Refund
+737,Server error during form submission,Portal & Server
+738,OTP not received on registered mobile number,Login & Authentication
+739,Login session expires frequently,Login & Authentication
+740,Refund not received for failed transaction,Payment & Refund
+741,Online payment failed while paying government fees,Payment & Refund
+742,Password reset link not working,Login & Authentication
+743,Password reset link not working,Login & Authentication
+744,Unable to login to e-governance portal,Login & Authentication
+745,Unable to login to e-governance portal,Login & Authentication
+746,Unable to track application status,Application Tracking
+747,Slow response from grievance portal,Portal & Server
+748,Caste certificate not generated after approval,Certificates & Documents
+749,Website crashes while submitting application,Portal & Server
+750,Portal not loading properly,Portal & Server
+751,Application rejected without reason,Certificates & Documents
+752,Birth certificate application stuck in pending status,Certificates & Documents
+753,Beneficiary details not updated,Application Tracking
+754,Error while uploading required documents,Certificates & Documents
+755,Electricity bill payment failed,Payment & Refund
+756,Payment deducted but service not delivered,Payment & Refund
+757,Error while uploading required documents,Certificates & Documents
+758,OTP not received on registered mobile number,Login & Authentication
+759,Slow response from grievance portal,Portal & Server
+760,Electricity bill payment failed,Payment & Refund
+761,Unable to track application status,Application Tracking
+762,Slow response from grievance portal,Portal & Server
+763,Unable to download income certificate,Certificates & Documents
+764,Beneficiary details not updated,Application Tracking
+765,Beneficiary details not updated,Application Tracking
+766,Caste certificate not generated after approval,Certificates & Documents
+767,Electricity bill payment failed,Payment & Refund
+768,OTP not received on registered mobile number,Login & Authentication
+769,No update received after submission,Application Tracking
+770,Password reset link not working,Login & Authentication
+771,Unable to track application status,Application Tracking
+772,Error while uploading required documents,Certificates & Documents
+773,No update received after submission,Application Tracking
+774,Payment deducted but service not delivered,Payment & Refund
+775,Server error during form submission,Portal & Server
+776,Payment deducted but service not delivered,Payment & Refund
+777,Refund not received for failed transaction,Payment & Refund
+778,Beneficiary details not updated,Application Tracking
+779,Slow response from grievance portal,Portal & Server
+780,Portal not opening on mobile device,Portal & Server
+781,Unable to track application status,Application Tracking
+782,Payment deducted but service not delivered,Payment & Refund
+783,Password reset link not working,Login & Authentication
+784,Electricity bill payment failed,Payment & Refund
+785,OTP not received on registered mobile number,Login & Authentication
+786,Property tax payment deducted twice,Payment & Refund
+787,Login session expires frequently,Login & Authentication
+788,Application rejected without reason,Certificates & Documents
+789,Caste certificate not generated after approval,Certificates & Documents
+790,Online payment failed while paying government fees,Payment & Refund
+791,OTP not received on registered mobile number,Login & Authentication
+792,Beneficiary details not updated,Application Tracking
+793,Password reset link not working,Login & Authentication
+794,Refund not received for failed transaction,Payment & Refund
+795,Portal not opening on mobile device,Portal & Server
+796,Beneficiary details not updated,Application Tracking
+797,Birth certificate application stuck in pending status,Certificates & Documents
+798,Slow response from grievance portal,Portal & Server
+799,Property tax payment deducted twice,Payment & Refund
+800,Error while uploading required documents,Certificates & Documents
+801,Login session expires frequently,Login & Authentication
+802,Wrong status shown in application tracking,Application Tracking
+803,No update received after submission,Application Tracking
+804,Caste certificate not generated after approval,Certificates & Documents
+805,Portal not loading properly,Portal & Server
+806,Refund not received for failed transaction,Payment & Refund
+807,Slow response from grievance portal,Portal & Server
+808,Server error during form submission,Portal & Server
+809,Website crashes while submitting application,Portal & Server
+810,No update received after submission,Application Tracking
+811,Application pending for long time,Application Tracking
+812,Electricity bill payment failed,Payment & Refund
+813,Refund not received for failed transaction,Payment & Refund
+814,Portal not loading properly,Portal & Server
+815,Birth certificate application stuck in pending status,Certificates & Documents
+816,Wrong status shown in application tracking,Application Tracking
+817,Property tax payment deducted twice,Payment & Refund
+818,Electricity bill payment failed,Payment & Refund
+819,Caste certificate not generated after approval,Certificates & Documents
+820,Login session expires frequently,Login & Authentication
+821,Error while uploading required documents,Certificates & Documents
+822,Wrong status shown in application tracking,Application Tracking
+823,No update received after submission,Application Tracking
+824,Portal not loading properly,Portal & Server
+825,Unable to login to e-governance portal,Login & Authentication
+826,Login session expires frequently,Login & Authentication
+827,Wrong status shown in application tracking,Application Tracking
+828,Application rejected without reason,Certificates & Documents
+829,Application rejected without reason,Certificates & Documents
+830,Error while uploading required documents,Certificates & Documents
+831,Digital signature not accepted during login,Login & Authentication
+832,Application rejected without reason,Certificates & Documents
+833,OTP not received on registered mobile number,Login & Authentication
+834,Login session expires frequently,Login & Authentication
+835,Wrong status shown in application tracking,Application Tracking
+836,Unable to login to e-governance portal,Login & Authentication
+837,Birth certificate application stuck in pending status,Certificates & Documents
+838,Unable to download income certificate,Certificates & Documents
+839,Digital signature not accepted during login,Login & Authentication
+840,Password reset link not working,Login & Authentication
+841,Login session expires frequently,Login & Authentication
+842,Caste certificate not generated after approval,Certificates & Documents
+843,Wrong status shown in application tracking,Application Tracking
+844,Unable to track application status,Application Tracking
+845,Website crashes while submitting application,Portal & Server
+846,Unable to login to e-governance portal,Login & Authentication
+847,Password reset link not working,Login & Authentication
+848,Birth certificate application stuck in pending status,Certificates & Documents
+849,Unable to download income certificate,Certificates & Documents
+850,OTP not received on registered mobile number,Login & Authentication
+851,Password reset link not working,Login & Authentication
+852,Birth certificate application stuck in pending status,Certificates & Documents
+853,Payment deducted but service not delivered,Payment & Refund
+854,Application pending for long time,Application Tracking
+855,Portal not opening on mobile device,Portal & Server
+856,Login session expires frequently,Login & Authentication
+857,Error while uploading required documents,Certificates & Documents
+858,Payment deducted but service not delivered,Payment & Refund
+859,Website crashes while submitting application,Portal & Server
+860,Application rejected without reason,Certificates & Documents
+861,Payment deducted but service not delivered,Payment & Refund
+862,OTP not received on registered mobile number,Login & Authentication
+863,Beneficiary details not updated,Application Tracking
+864,Application rejected without reason,Certificates & Documents
+865,Unable to track application status,Application Tracking
+866,Unable to track application status,Application Tracking
+867,No update received after submission,Application Tracking
+868,Application pending for long time,Application Tracking
+869,Server error during form submission,Portal & Server
+870,Birth certificate application stuck in pending status,Certificates & Documents
+871,Payment deducted but service not delivered,Payment & Refund
+872,Wrong status shown in application tracking,Application Tracking
+873,Online payment failed while paying government fees,Payment & Refund
+874,Login session expires frequently,Login & Authentication
+875,Refund not received for failed transaction,Payment & Refund
+876,Login session expires frequently,Login & Authentication
+877,Caste certificate not generated after approval,Certificates & Documents
+878,Electricity bill payment failed,Payment & Refund
+879,Birth certificate application stuck in pending status,Certificates & Documents
+880,Online payment failed while paying government fees,Payment & Refund
+881,Birth certificate application stuck in pending status,Certificates & Documents
+882,Birth certificate application stuck in pending status,Certificates & Documents
+883,Unable to download income certificate,Certificates & Documents
+884,Online payment failed while paying government fees,Payment & Refund
+885,Application pending for long time,Application Tracking
+886,Unable to track application status,Application Tracking
+887,Website crashes while submitting application,Portal & Server
+888,Server error during form submission,Portal & Server
+889,Password reset link not working,Login & Authentication
+890,Unable to login to e-governance portal,Login & Authentication
+891,Payment deducted but service not delivered,Payment & Refund
+892,Unable to track application status,Application Tracking
+893,Server error during form submission,Portal & Server
+894,Unable to login to e-governance portal,Login & Authentication
+895,Application rejected without reason,Certificates & Documents
+896,Payment deducted but service not delivered,Payment & Refund
+897,Beneficiary details not updated,Application Tracking
+898,Application pending for long time,Application Tracking
+899,Refund not received for failed transaction,Payment & Refund
+900,Website crashes while submitting application,Portal & Server
+901,OTP not received on registered mobile number,Login & Authentication
+902,No update received after submission,Application Tracking
+903,Portal not loading properly,Portal & Server
+904,Beneficiary details not updated,Application Tracking
+905,Error while uploading required documents,Certificates & Documents
+906,No update received after submission,Application Tracking
+907,Online payment failed while paying government fees,Payment & Refund
+908,Website crashes while submitting application,Portal & Server
+909,Login session expires frequently,Login & Authentication
+910,Application pending for long time,Application Tracking
+911,OTP not received on registered mobile number,Login & Authentication
+912,Application pending for long time,Application Tracking
+913,Unable to track application status,Application Tracking
+914,Server error during form submission,Portal & Server
+915,Wrong status shown in application tracking,Application Tracking
+916,Refund not received for failed transaction,Payment & Refund
+917,Electricity bill payment failed,Payment & Refund
+918,Slow response from grievance portal,Portal & Server
+919,Server error during form submission,Portal & Server
+920,Online payment failed while paying government fees,Payment & Refund
+921,Application rejected without reason,Certificates & Documents
+922,Refund not received for failed transaction,Payment & Refund
+923,Caste certificate not generated after approval,Certificates & Documents
+924,No update received after submission,Application Tracking
+925,Unable to track application status,Application Tracking
+926,Birth certificate application stuck in pending status,Certificates & Documents
+927,Server error during form submission,Portal & Server
+928,Error while uploading required documents,Certificates & Documents
+929,Online payment failed while paying government fees,Payment & Refund
+930,Password reset link not working,Login & Authentication
+931,Caste certificate not generated after approval,Certificates & Documents
+932,Server error during form submission,Portal & Server
+933,Property tax payment deducted twice,Payment & Refund
+934,Birth certificate application stuck in pending status,Certificates & Documents
+935,Birth certificate application stuck in pending status,Certificates & Documents
+936,Application rejected without reason,Certificates & Documents
+937,Password reset link not working,Login & Authentication
+938,Application pending for long time,Application Tracking
+939,Birth certificate application stuck in pending status,Certificates & Documents
+940,Portal not loading properly,Portal & Server
+941,Electricity bill payment failed,Payment & Refund
+942,Property tax payment deducted twice,Payment & Refund
+943,Birth certificate application stuck in pending status,Certificates & Documents
+944,Error while uploading required documents,Certificates & Documents
+945,Website crashes while submitting application,Portal & Server
+946,Payment deducted but service not delivered,Payment & Refund
+947,Online payment failed while paying government fees,Payment & Refund
+948,OTP not received on registered mobile number,Login & Authentication
+949,Property tax payment deducted twice,Payment & Refund
+950,Property tax payment deducted twice,Payment & Refund
+951,No update received after submission,Application Tracking
+952,Unable to download income certificate,Certificates & Documents
+953,Property tax payment deducted twice,Payment & Refund
+954,Beneficiary details not updated,Application Tracking
+955,Property tax payment deducted twice,Payment & Refund
+956,Birth certificate application stuck in pending status,Certificates & Documents
+957,Error while uploading required documents,Certificates & Documents
+958,Caste certificate not generated after approval,Certificates & Documents
+959,Birth certificate application stuck in pending status,Certificates & Documents
+960,Application rejected without reason,Certificates & Documents
+961,Digital signature not accepted during login,Login & Authentication
+962,Password reset link not working,Login & Authentication
+963,Electricity bill payment failed,Payment & Refund
+964,Unable to track application status,Application Tracking
+965,Unable to track application status,Application Tracking
+966,Application pending for long time,Application Tracking
+967,Password reset link not working,Login & Authentication
+968,Application rejected without reason,Certificates & Documents
+969,Digital signature not accepted during login,Login & Authentication
+970,No update received after submission,Application Tracking
+971,Application rejected without reason,Certificates & Documents
+972,Payment deducted but service not delivered,Payment & Refund
+973,Password reset link not working,Login & Authentication
+974,Electricity bill payment failed,Payment & Refund
+975,Portal not loading properly,Portal & Server
+976,Beneficiary details not updated,Application Tracking
+977,Server error during form submission,Portal & Server
+978,Refund not received for failed transaction,Payment & Refund
+979,Refund not received for failed transaction,Payment & Refund
+980,Portal not opening on mobile device,Portal & Server
+981,Slow response from grievance portal,Portal & Server
+982,Application pending for long time,Application Tracking
+983,Beneficiary details not updated,Application Tracking
+984,Unable to track application status,Application Tracking
+985,Beneficiary details not updated,Application Tracking
+986,Application pending for long time,Application Tracking
+987,OTP not received on registered mobile number,Login & Authentication
+988,Server error during form submission,Portal & Server
+989,Beneficiary details not updated,Application Tracking
+990,Error while uploading required documents,Certificates & Documents
+991,Wrong status shown in application tracking,Application Tracking
+992,Website crashes while submitting application,Portal & Server
+993,Website crashes while submitting application,Portal & Server
+994,Birth certificate application stuck in pending status,Certificates & Documents
+995,Error while uploading required documents,Certificates & Documents
+996,Online payment failed while paying government fees,Payment & Refund
+997,Property tax payment deducted twice,Payment & Refund
+998,Application rejected without reason,Certificates & Documents
+999,Payment deducted but service not delivered,Payment & Refund
+1000,Login session expires frequently,Login & Authentication
